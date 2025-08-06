@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitForm Fusion - FAQs</title>
+    <link rel="stylesheet" href="website.css">
+    <style>
+        body {
+            background-color: #fef8f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .faq-container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(151, 47, 68, 0.15);
+        }
+        
+        .faq-header {
+            text-align: center;
+            color: #972f44;
+            font-size: 42px;
+            margin-bottom: 40px;
+            font-family: 'Segoe UI Black', sans-serif;
+        }
+        
+        .search-container {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 30px;
+        }
+        
+        .search-box {
+            padding: 15px 20px;
+            width: 70%;
+            border: 2px solid #fcdbd4;
+            border-radius: 50px;
+            font-size: 18px;
+            outline: none;
+            transition: all 0.3s ease;
+        }
+        
+        .search-box:focus {
+            border-color: #972f44;
+            box-shadow: 0 0 10px rgba(151, 47, 68, 0.2);
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #fcdbd4;
+            padding: 20px 0;
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item.active {
+            background-color: #fef1ee;
+            border-radius: 8px;
+            padding: 20px;
+        }
+        
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-size: 24px;
+            color: #972f44;
+            font-weight: 600;
+            padding: 10px 0;
+        }
+        
+        .faq-question:hover {
+            color: #a8344c;
+        }
+        
+        .faq-icon {
+            font-size: 28px;
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            font-size: 20px;
+            line-height: 1.6;
+            color: #555;
+            padding-left: 20px;
+            border-left: 3px solid transparent;
+        }
+        
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 15px 0 5px 20px;
+            border-left-color: #972f44;
+        }
+        
+        .faq-item.active .faq-icon {
+            transform: rotate(45deg);
+            color: #a8344c;
+        }
+        
+        .category-title {
+            color: #972f44;
+            font-size: 32px;
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #fcdbd4;
+        }
+        
+        .contact-promo {
+            background: linear-gradient(to right, #fcdbd4, #fef1ee);
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 40px;
+            color: #972f44;
+        }
+        
+        .contact-promo a {
+            color: #972f44;
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        
+        .contact-promo a:hover {
+            text-decoration: none;
+        }
+        
+        @media (max-width: 768px) {
+            .faq-question {
+                font-size: 20px;
+            }
+            
+            .search-box {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <table style="font-size:25px;color:darkblue;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+        <tr>
+            <td><a href="mapping.html"><img src="C:\wsd_web_mp\images\logo.png" style="width:120px; height:130px;"></a></td>
+            <td class="heading"><a href="explore.html"> Explore </a></td>
+            <td class="heading"><a href="class.html"> Classes </a></td>
+            <td class="heading"><a href="join.html"> Register</a> </td>
+            <td class="heading"><a href="faq.html"> FAQs </a></td>
+            <td class="heading"><a href="contact_us.html">Contact Us </a></td>
+        </tr>
+    </table>
+
+    <!-- FAQ Content -->
+    <div class="faq-container">
+        <h1 class="faq-header">Frequently Asked Questions</h1>
+        
+        <div class="search-container">
+            <input type="text" class="search-box" placeholder="Search for questions..." id="faqSearch">
+        </div>
+        
+        <!-- General Questions -->
+        <h2 class="category-title">General Questions</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                What is FitForm Fusion?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                FitForm Fusion is a wellness studio offering yoga and pilates classes for all levels. 
+                We combine traditional techniques with modern approaches to help you achieve physical 
+                and mental well-being in a supportive community environment.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                Where are you located?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Our studio is located at 123 R. N. Street, Andheri(West), Mumbai-400058. 
+                We're easily accessible by public transport and have ample parking space available.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                What are your operating hours?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Our studio is open from 6:00 AM to 9:00 PM Monday through Saturday, and from 7:00 AM to 6:00 PM on Sundays. 
+                Class schedules vary throughout the day - please check our Classes page for the current timetable.
+            </div>
+        </div>
+        
+        <!-- Registration & Memberships -->
+        <h2 class="category-title">Registration & Memberships</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                How do I sign up for a class?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                You can register for classes in three ways:<br>
+                1. Visit our <a href="join.html">Register page</a> and select a membership plan<br>
+                2. Call us at +91 932-632-6775 to book over the phone<br>
+                3. Visit our studio in person to register and tour our facilities<br>
+                We recommend registering at least 24 hours in advance for popular classes.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                Can I try a class before committing to a membership?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Absolutely! We offer trial classes for both yoga and pilates at a discounted rate. 
+                You can book a trial class through our <a href="join.html">Register page</a> or by contacting us directly. 
+                It's a great way to experience our teaching style and facilities before making a commitment.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                What is your cancellation policy?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                You can cancel or reschedule a class up to 12 hours before the start time without penalty. 
+                Cancellations within 12 hours of class time will result in the loss of that class session. 
+                For monthly memberships, we allow one late cancellation per month without penalty.
+            </div>
+        </div>
+        
+        <!-- Classes & Instructors -->
+        <h2 class="category-title">Classes & Instructors</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                Do I need prior experience to join?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Not at all! We offer classes for all levels, including complete beginners. 
+                Our instructors are skilled at providing modifications for different abilities. 
+                We recommend starting with our beginner-level classes if you're new to yoga or pilates, 
+                and our instructors will help you progress at your own pace.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                What should I bring to class?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                We recommend bringing:<br>
+                - Comfortable workout clothing<br>
+                - A water bottle<br>
+                - A small towel<br>
+                We provide yoga mats, blocks, straps, and all other necessary equipment. 
+                If you prefer to use your own mat, you're welcome to bring it.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                How do I know which class is right for me?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                We offer classes at different levels (beginner, advanced) and styles. 
+                You can filter classes by difficulty level on our <a href="class.html">Classes page</a>. 
+                If you're unsure, we recommend starting with a beginner class or contacting us for a personalized recommendation. 
+                Our instructors are also available before and after classes to answer questions.
+            </div>
+        </div>
+        
+        <!-- Facilities & Amenities -->
+        <h2 class="category-title">Facilities & Amenities</h2>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                Do you have changing rooms and showers?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes, we have spacious changing rooms with lockers and shower facilities. 
+                We provide towels, shower gel, shampoo, and hair dryers for your convenience. 
+                Lockers require a padlock, which you can bring or rent at our front desk.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                Is there parking available?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                Yes, we have dedicated parking for our clients. 
+                The parking area is located behind our building and is accessible from the side street. 
+                Parking is free for all class participants.
+            </div>
+        </div>
+        
+        <div class="faq-item">
+            <div class="faq-question">
+                Do you sell water or refreshments?
+                <span class="faq-icon">+</span>
+            </div>
+            <div class="faq-answer">
+                We have a refreshment area with complimentary infused water and tea. 
+                We also sell bottled water, energy bars, and healthy snacks. 
+                Additionally, we offer protein shakes and fresh juices after classes.
+            </div>
+        </div>
+        
+        <!-- Contact Promo Section -->
+        <div class="contact-promo">
+            <h2>Still have questions?</h2>
+            <p>Our team is always ready to help you with any additional inquiries.</p>
+            <p>Contact us at <a href="tel:+919326326775">+91 932-632-6775</a> or <a href="mailto:fitformfusion@gmail.com">fitformfusion@gmail.com</a></p>
+            <p>Visit our <a href="contact_us.html">Contact page</a> for more ways to reach us.</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // FAQ toggle functionality
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+                    // Toggle active class on clicked item
+                    item.classList.toggle('active');
+                    
+                    // Close other open items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item && otherItem.classList.contains('active')) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                });
+            });
+            
+            // FAQ search functionality
+            const searchInput = document.getElementById('faqSearch');
+            
+            searchInput.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase();
+                
+                faqItems.forEach(item => {
+                    const question = item.querySelector('.faq-question').textContent.toLowerCase();
+                    const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+                    
+                    if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                        item.style.display = 'block';
+                        
+                        // Highlight the search term
+                        const questionElement = item.querySelector('.faq-question');
+                        const answerElement = item.querySelector('.faq-answer');
+                        
+                        const regex = new RegExp(searchTerm, 'gi');
+                        
+                        questionElement.innerHTML = questionElement.textContent.replace(
+                            regex, match => `<span style="background-color: #ffeb3b;">${match}</span>`
+                        );
+                        
+                        answerElement.innerHTML = answerElement.textContent.replace(
+                            regex, match => `<span style="background-color: #ffeb3b;">${match}</span>`
+                        );
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+            
+            // Open first FAQ by default
+            if (faqItems.length > 0) {
+                faqItems[0].classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>
